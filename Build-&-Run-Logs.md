@@ -1,5 +1,15 @@
 # Nukita + Apptainer
 
-> Note: Run 1 is not the first run. It is the first recorded run.
+> Note: Run 1 is not the first run. It is the first recorded run. Also, Build 1 is not the first build.
 
-[Run_1](https://gist.github.com/Suave101/424276368bb62fc7c5b2e0a2181e85ce)
+### [Build_1](https://gist.github.com/Suave101/d56abcbd40e772191ade491433b0ab6c) - Succeeded in 65 min
+
+### [Run_1](https://gist.github.com/Suave101/424276368bb62fc7c5b2e0a2181e85ce) - Failed
+* `TypeError` in JAX
+* `IndexError` in NumPy
+* Attempt fix by adding a `sitecustomize.py` file
+
+### [Run_2](https://gist.github.com/Suave101/42334e0b1b2a03353b50007b0041198f) - Failed
+* Nuitka standalone binaries run in an isolated Python runtime and intentionally ignore host environment variables like `PYTHONPATH` and external `sitecustomize.py` files.
+* We will patch to experiment.py to fix the errors found in `Run_1`
+
