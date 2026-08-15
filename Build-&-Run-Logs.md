@@ -13,3 +13,5 @@
 * Nuitka standalone binaries run in an isolated Python runtime and intentionally ignore host environment variables like `PYTHONPATH` and external `sitecustomize.py` files.
 * We will patch to experiment.py to fix the errors found in `Run_1`
 
+### [Build_2](https://gist.github.com/Suave101/df5f7c47f0f758e35f4c284e995c5a87) - Succeeded in 65 min
+
