@@ -16,4 +16,8 @@
 ### [Build_2](https://gist.github.com/Suave101/df5f7c47f0f758e35f4c284e995c5a87) - Succeeded in 65 min
 
 ### [Run_3](https://gist.github.com/Suave101/4fc78bfe4481757b748cfb4c9423675c) - Failed
+* Increased sample size
+
+### [Run_4](https://gist.github.com/Suave101/645616275ded63dd5f3d71bff3e925c5) - Failed
+* We must update `experiment.py`
 
