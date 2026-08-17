@@ -1,5 +1,15 @@
 # Nukita + Apptainer
 
+## Hosting Solution
+
+### Docker Hub
+* In Progress
+
+### GitHub
+* In Progress
+
+## Build and Testing Logs
+
 > Note: Run 1 is not the first run. It is the first recorded run. Also, Build 1 is not the first build.
 
 ### [Build_1](https://gist.github.com/Suave101/d56abcbd40e772191ade491433b0ab6c) - Succeeded in 65 min
