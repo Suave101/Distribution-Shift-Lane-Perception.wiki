@@ -23,4 +23,22 @@
 
 ### [Build_3](https://gist.github.com/Suave101/2dc0a5b3c22558c1a2626fb2bcfd2414) - Succeeded in 65 min
 
-#### [Run_5]()
+#### [Run_5](https://gist.github.com/Suave101/4aa64167e8ab05747a50ba7264e6f150) - Succeeded
+* Succeeded using the following configuration:
+```
+apptainer exec \
+    --nv \
+    --bind /home1/adoyle2025:/home1/adoyle2025 \
+    shift-detector.sif \
+    /app/experiment.dist/shift_detector \
+    --source_dir /home1/adoyle2025/Datasets/Datasets/Curvelanes/train \
+    --source_list_path /home1/adoyle2025/Datasets/Datasets/Curvelanes/train/train.txt \
+    --target_dir /home1/adoyle2025/Datasets/Datasets/Curvelanes/valid \
+    --target_list_path /home1/adoyle2025/Datasets/Datasets/Curvelanes/valid/valid.txt \
+    --num_runs 2 \
+    --sample_size 50 \
+    --batch_size 50 \
+    --permutation_test_iterations 0 \
+    --file_location /home1/adoyle2025/suave101/Distribution-Shift-Lane-Perception/experiment_output \
+    imagenet_weights
+```
