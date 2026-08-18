@@ -3,7 +3,16 @@
 ## Hosting Solution
 
 ### Docker Hub
-* In Progress
+Here is the link to the docker repository with the CPU Based Image:
+[hub.docker.com/repository/docker/alexanderdoyle313/shift-detector](https://hub.docker.com/repository/docker/alexanderdoyle313/shift-detector)
+
+Prerequisites:
+* Docker
+
+To install the container, run this command in the command prompt:
+```
+docker pull alexanderdoyle313/shift-detector
+```
 
 ### GitHub
 * In Progress
