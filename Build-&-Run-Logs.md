@@ -52,3 +52,7 @@ apptainer exec \
     --file_location /home1/adoyle2025/suave101/Distribution-Shift-Lane-Perception/experiment_output \
     imagenet_weights
 ```
+
+#### [Run_6](https://gist.github.com/Suave101/926bc0e246c16a420ffafe80acf525e3) - Exceeded Runtime Allowance
+* Ran with 4 Hours of allotted time on Slurm Cluster
+* Fix by running with an allotted time of 12 Hours
