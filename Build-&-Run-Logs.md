@@ -8,10 +8,30 @@ Here is the link to the docker repository with the CPU Based Image:
 
 Prerequisites:
 * Docker
+* Apptainer
 
 To install the container, run this command in the command prompt:
 ```
 docker pull alexanderdoyle313/shift-detector
+```
+
+To run a sample run, you can run this command with your datasets:
+```
+apptainer exec \
+    --nv \
+    --bind /home1/username:/home1/username\
+    shift-detector.sif \
+    /app/experiment.dist/shift_detector \
+    --source_dir /home1/username/Datasets/Curvelanes/train \
+    --source_list_path /home1/username/Datasets/Curvelanes/train/train.txt \
+    --target_dir /home1/username/Datasets/Curvelanes/valid \
+    --target_list_path /home1/username/Datasets/Curvelanes/valid/valid.txt \
+    --num_runs 2 \
+    --sample_size 50 \
+    --batch_size 50 \
+    --permutation_test_iterations 0 \
+    --file_location /home1/username/Distribution-Shift-Lane-Perception/experiment_output \
+    imagenet_weights
 ```
 
 ### GitHub
@@ -47,18 +67,18 @@ docker pull alexanderdoyle313/shift-detector
 ```
 apptainer exec \
     --nv \
-    --bind /home1/adoyle2025:/home1/adoyle2025 \
+    --bind /home1/username:/home1/username\
     shift-detector.sif \
     /app/experiment.dist/shift_detector \
-    --source_dir /home1/adoyle2025/Datasets/Datasets/Curvelanes/train \
-    --source_list_path /home1/adoyle2025/Datasets/Datasets/Curvelanes/train/train.txt \
-    --target_dir /home1/adoyle2025/Datasets/Datasets/Curvelanes/valid \
-    --target_list_path /home1/adoyle2025/Datasets/Datasets/Curvelanes/valid/valid.txt \
+    --source_dir /home1/username/Datasets/Datasets/Curvelanes/train \
+    --source_list_path /home1/username/Datasets/Datasets/Curvelanes/train/train.txt \
+    --target_dir /home1/username/Datasets/Datasets/Curvelanes/valid \
+    --target_list_path /home1/username/Datasets/Datasets/Curvelanes/valid/valid.txt \
     --num_runs 2 \
     --sample_size 50 \
     --batch_size 50 \
     --permutation_test_iterations 0 \
-    --file_location /home1/adoyle2025/suave101/Distribution-Shift-Lane-Perception/experiment_output \
+    --file_location /home1/username/Distribution-Shift-Lane-Perception/experiment_output \
     imagenet_weights
 ```
 
