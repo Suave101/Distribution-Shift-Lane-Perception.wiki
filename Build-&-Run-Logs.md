@@ -83,5 +83,8 @@ apptainer exec \
 ```
 
 #### [Run_6](https://gist.github.com/Suave101/926bc0e246c16a420ffafe80acf525e3) - Exceeded Runtime Allowance
+* Large Scale Run
 * Ran with 4 Hours of allotted time on Slurm Cluster
 * Fix by running with an allotted time of 12 Hours
+
+#### [Run_7](https://gist.github.com/Suave101/5b624be5ac9c2a165842126abfc6724d) - Succeeded
